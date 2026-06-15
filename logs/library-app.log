@@ -1,0 +1,150 @@
+[2026-06-15 07:18:55] [INFO] [com.example.library.LibraryApplication] - Starting LibraryApplication using Java 21.0.10 with PID 16108 (C:\Users\GIA HUY\Desktop\base-project-ss13\target\classes started by GIA HUY in C:\Users\GIA HUY\Desktop\base-project-ss13)
+[2026-06-15 07:18:55] [DEBUG] [com.example.library.LibraryApplication] - Running with Spring Boot v3.2.5, Spring v6.1.6
+[2026-06-15 07:18:55] [INFO] [com.example.library.LibraryApplication] - No active profile set, falling back to 1 default profile: "default"
+[2026-06-15 07:18:55] [INFO] [org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor] - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+[2026-06-15 07:18:55] [INFO] [org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor] - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+[2026-06-15 07:18:55] [INFO] [org.springframework.data.repository.config.RepositoryConfigurationDelegate] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-06-15 07:18:55] [INFO] [org.springframework.data.repository.config.RepositoryConfigurationDelegate] - Finished Spring Data repository scanning in 35 ms. Found 1 JPA repository interface.
+[2026-06-15 07:18:56] [INFO] [org.springframework.boot.web.embedded.tomcat.TomcatWebServer] - Tomcat initialized with port 8080 (http)
+[2026-06-15 07:18:56] [INFO] [org.apache.coyote.http11.Http11NioProtocol] - Initializing ProtocolHandler ["http-nio-8080"]
+[2026-06-15 07:18:56] [INFO] [org.apache.catalina.core.StandardService] - Starting service [Tomcat]
+[2026-06-15 07:18:56] [INFO] [org.apache.catalina.core.StandardEngine] - Starting Servlet engine: [Apache Tomcat/10.1.20]
+[2026-06-15 07:18:56] [INFO] [org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/]] - Initializing Spring embedded WebApplicationContext
+[2026-06-15 07:18:56] [INFO] [org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext] - Root WebApplicationContext: initialization completed in 835 ms
+[2026-06-15 07:18:56] [INFO] [org.hibernate.jpa.internal.util.LogHelper] - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-06-15 07:18:56] [INFO] [org.hibernate.Version] - HHH000412: Hibernate ORM core version 6.4.4.Final
+[2026-06-15 07:18:56] [INFO] [org.hibernate.cache.internal.RegionFactoryInitiator] - HHH000026: Second-level cache disabled
+[2026-06-15 07:18:56] [INFO] [org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-06-15 07:18:56] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Starting...
+[2026-06-15 07:18:56] [INFO] [com.zaxxer.hikari.pool.HikariPool] - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@c8510eb
+[2026-06-15 07:18:56] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Start completed.
+[2026-06-15 07:18:57] [INFO] [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-06-15 07:18:57] [INFO] [org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-15 07:18:57] [WARN] [org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-06-15 07:18:57] [INFO] [org.springframework.boot.devtools.autoconfigure.OptionalLiveReloadServer] - LiveReload server is running on port 35729
+[2026-06-15 07:18:57] [INFO] [org.apache.coyote.http11.Http11NioProtocol] - Starting ProtocolHandler ["http-nio-8080"]
+[2026-06-15 07:18:57] [INFO] [org.springframework.boot.web.embedded.tomcat.TomcatWebServer] - Tomcat started on port 8080 (http) with context path ''
+[2026-06-15 07:18:57] [INFO] [com.example.library.LibraryApplication] - Started LibraryApplication in 2.856 seconds (process running for 4.28)
+[2026-06-15 07:19:03] [INFO] [org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] - Restarting due to 8 class path changes (0 additions, 7 deletions, 1 modification)
+[2026-06-15 07:19:03] [INFO] [org.apache.coyote.http11.Http11NioProtocol] - Stopping ProtocolHandler ["http-nio-8080"]
+[2026-06-15 07:19:03] [INFO] [org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-15 07:19:03] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Shutdown initiated...
+[2026-06-15 07:19:03] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Shutdown completed.
+[2026-06-15 07:19:03] [INFO] [com.example.library.LibraryApplication] - Starting LibraryApplication using Java 21.0.10 with PID 16108 (C:\Users\GIA HUY\Desktop\base-project-ss13\target\classes started by GIA HUY in C:\Users\GIA HUY\Desktop\base-project-ss13)
+[2026-06-15 07:19:03] [DEBUG] [com.example.library.LibraryApplication] - Running with Spring Boot v3.2.5, Spring v6.1.6
+[2026-06-15 07:19:03] [INFO] [com.example.library.LibraryApplication] - No active profile set, falling back to 1 default profile: "default"
+[2026-06-15 07:19:03] [INFO] [org.springframework.data.repository.config.RepositoryConfigurationDelegate] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-06-15 07:19:03] [INFO] [org.springframework.data.repository.config.RepositoryConfigurationDelegate] - Finished Spring Data repository scanning in 1 ms. Found 0 JPA repository interfaces.
+[2026-06-15 07:19:03] [INFO] [org.springframework.boot.web.embedded.tomcat.TomcatWebServer] - Tomcat initialized with port 8080 (http)
+[2026-06-15 07:19:03] [INFO] [org.apache.coyote.http11.Http11NioProtocol] - Initializing ProtocolHandler ["http-nio-8080"]
+[2026-06-15 07:19:03] [INFO] [org.apache.catalina.core.StandardService] - Starting service [Tomcat]
+[2026-06-15 07:19:03] [INFO] [org.apache.catalina.core.StandardEngine] - Starting Servlet engine: [Apache Tomcat/10.1.20]
+[2026-06-15 07:19:03] [INFO] [org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/]] - Initializing Spring embedded WebApplicationContext
+[2026-06-15 07:19:03] [INFO] [org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext] - Root WebApplicationContext: initialization completed in 310 ms
+[2026-06-15 07:19:03] [INFO] [org.hibernate.jpa.internal.util.LogHelper] - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-06-15 07:19:03] [INFO] [org.hibernate.cache.internal.RegionFactoryInitiator] - HHH000026: Second-level cache disabled
+[2026-06-15 07:19:03] [INFO] [org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-06-15 07:19:03] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-2 - Starting...
+[2026-06-15 07:19:03] [INFO] [com.zaxxer.hikari.pool.HikariPool] - HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@b4e74bb
+[2026-06-15 07:19:03] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-2 - Start completed.
+[2026-06-15 07:19:03] [INFO] [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-06-15 07:19:03] [INFO] [org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-15 07:19:03] [WARN] [org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-06-15 07:19:03] [INFO] [org.springframework.boot.devtools.autoconfigure.OptionalLiveReloadServer] - LiveReload server is running on port 35729
+[2026-06-15 07:19:03] [INFO] [org.apache.coyote.http11.Http11NioProtocol] - Starting ProtocolHandler ["http-nio-8080"]
+[2026-06-15 07:19:03] [INFO] [org.springframework.boot.web.embedded.tomcat.TomcatWebServer] - Tomcat started on port 8080 (http) with context path ''
+[2026-06-15 07:19:03] [INFO] [com.example.library.LibraryApplication] - Started LibraryApplication in 0.592 seconds (process running for 10.368)
+[2026-06-15 07:19:03] [INFO] [org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener] - Condition evaluation unchanged
+[2026-06-15 07:19:05] [INFO] [org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] - Restarting due to 7 class path changes (7 additions, 0 deletions, 0 modifications)
+[2026-06-15 07:19:05] [INFO] [org.apache.coyote.http11.Http11NioProtocol] - Stopping ProtocolHandler ["http-nio-8080"]
+[2026-06-15 07:19:05] [INFO] [org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-15 07:19:05] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-2 - Shutdown initiated...
+[2026-06-15 07:19:05] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-2 - Shutdown completed.
+[2026-06-15 07:19:05] [INFO] [com.example.library.LibraryApplication] - Starting LibraryApplication using Java 21.0.10 with PID 16108 (C:\Users\GIA HUY\Desktop\base-project-ss13\target\classes started by GIA HUY in C:\Users\GIA HUY\Desktop\base-project-ss13)
+[2026-06-15 07:19:05] [DEBUG] [com.example.library.LibraryApplication] - Running with Spring Boot v3.2.5, Spring v6.1.6
+[2026-06-15 07:19:05] [INFO] [com.example.library.LibraryApplication] - No active profile set, falling back to 1 default profile: "default"
+[2026-06-15 07:19:05] [INFO] [org.springframework.data.repository.config.RepositoryConfigurationDelegate] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-06-15 07:19:05] [INFO] [org.springframework.data.repository.config.RepositoryConfigurationDelegate] - Finished Spring Data repository scanning in 8 ms. Found 1 JPA repository interface.
+[2026-06-15 07:19:05] [INFO] [org.springframework.boot.web.embedded.tomcat.TomcatWebServer] - Tomcat initialized with port 8080 (http)
+[2026-06-15 07:19:05] [INFO] [org.apache.coyote.http11.Http11NioProtocol] - Initializing ProtocolHandler ["http-nio-8080"]
+[2026-06-15 07:19:05] [INFO] [org.apache.catalina.core.StandardService] - Starting service [Tomcat]
+[2026-06-15 07:19:05] [INFO] [org.apache.catalina.core.StandardEngine] - Starting Servlet engine: [Apache Tomcat/10.1.20]
+[2026-06-15 07:19:05] [INFO] [org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/]] - Initializing Spring embedded WebApplicationContext
+[2026-06-15 07:19:05] [INFO] [org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext] - Root WebApplicationContext: initialization completed in 296 ms
+[2026-06-15 07:19:05] [INFO] [org.hibernate.jpa.internal.util.LogHelper] - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-06-15 07:19:05] [INFO] [org.hibernate.cache.internal.RegionFactoryInitiator] - HHH000026: Second-level cache disabled
+[2026-06-15 07:19:05] [INFO] [org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-06-15 07:19:05] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-3 - Starting...
+[2026-06-15 07:19:05] [INFO] [com.zaxxer.hikari.pool.HikariPool] - HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1ed7a1aa
+[2026-06-15 07:19:05] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-3 - Start completed.
+[2026-06-15 07:19:05] [INFO] [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-06-15 07:19:05] [INFO] [org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-15 07:19:05] [WARN] [org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-06-15 07:19:05] [INFO] [org.springframework.boot.devtools.autoconfigure.OptionalLiveReloadServer] - LiveReload server is running on port 35729
+[2026-06-15 07:19:05] [INFO] [org.apache.coyote.http11.Http11NioProtocol] - Starting ProtocolHandler ["http-nio-8080"]
+[2026-06-15 07:19:05] [INFO] [org.springframework.boot.web.embedded.tomcat.TomcatWebServer] - Tomcat started on port 8080 (http) with context path ''
+[2026-06-15 07:19:05] [INFO] [com.example.library.LibraryApplication] - Started LibraryApplication in 0.542 seconds (process running for 12.362)
+[2026-06-15 07:19:05] [INFO] [org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener] - Condition evaluation unchanged
+[2026-06-15 07:25:57] [INFO] [org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-15 07:25:57] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-3 - Shutdown initiated...
+[2026-06-15 07:25:57] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-3 - Shutdown completed.
+[2026-06-15 07:26:15] [INFO] [com.example.library.LibraryApplication] - Starting LibraryApplication using Java 21.0.10 with PID 25932 (C:\Users\GIA HUY\Desktop\base-project-ss13\target\classes started by GIA HUY in C:\Users\GIA HUY\Desktop\base-project-ss13)
+[2026-06-15 07:26:15] [DEBUG] [com.example.library.LibraryApplication] - Running with Spring Boot v3.2.5, Spring v6.1.6
+[2026-06-15 07:26:15] [INFO] [com.example.library.LibraryApplication] - No active profile set, falling back to 1 default profile: "default"
+[2026-06-15 07:26:15] [INFO] [org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor] - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+[2026-06-15 07:26:15] [INFO] [org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor] - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+[2026-06-15 07:26:15] [INFO] [org.springframework.data.repository.config.RepositoryConfigurationDelegate] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-06-15 07:26:15] [INFO] [org.springframework.data.repository.config.RepositoryConfigurationDelegate] - Finished Spring Data repository scanning in 28 ms. Found 1 JPA repository interface.
+[2026-06-15 07:26:16] [INFO] [org.springframework.boot.web.embedded.tomcat.TomcatWebServer] - Tomcat initialized with port 8080 (http)
+[2026-06-15 07:26:16] [INFO] [org.apache.coyote.http11.Http11NioProtocol] - Initializing ProtocolHandler ["http-nio-8080"]
+[2026-06-15 07:26:16] [INFO] [org.apache.catalina.core.StandardService] - Starting service [Tomcat]
+[2026-06-15 07:26:16] [INFO] [org.apache.catalina.core.StandardEngine] - Starting Servlet engine: [Apache Tomcat/10.1.20]
+[2026-06-15 07:26:16] [INFO] [org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/]] - Initializing Spring embedded WebApplicationContext
+[2026-06-15 07:26:16] [INFO] [org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext] - Root WebApplicationContext: initialization completed in 790 ms
+[2026-06-15 07:26:16] [INFO] [org.hibernate.jpa.internal.util.LogHelper] - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-06-15 07:26:16] [INFO] [org.hibernate.Version] - HHH000412: Hibernate ORM core version 6.4.4.Final
+[2026-06-15 07:26:16] [INFO] [org.hibernate.cache.internal.RegionFactoryInitiator] - HHH000026: Second-level cache disabled
+[2026-06-15 07:26:16] [INFO] [org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-06-15 07:26:16] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Starting...
+[2026-06-15 07:26:16] [INFO] [com.zaxxer.hikari.pool.HikariPool] - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6a0a0e8a
+[2026-06-15 07:26:16] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Start completed.
+[2026-06-15 07:26:17] [INFO] [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-06-15 07:26:17] [INFO] [org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-15 07:26:17] [WARN] [org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-06-15 07:26:17] [INFO] [org.springframework.boot.devtools.autoconfigure.OptionalLiveReloadServer] - LiveReload server is running on port 35729
+[2026-06-15 07:26:17] [INFO] [org.apache.coyote.http11.Http11NioProtocol] - Starting ProtocolHandler ["http-nio-8080"]
+[2026-06-15 07:26:17] [INFO] [org.springframework.boot.web.embedded.tomcat.TomcatWebServer] - Tomcat started on port 8080 (http) with context path ''
+[2026-06-15 07:26:17] [INFO] [com.example.library.LibraryApplication] - Started LibraryApplication in 2.507 seconds (process running for 3.033)
+[2026-06-15 07:28:52] [INFO] [org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-15 07:28:52] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Shutdown initiated...
+[2026-06-15 07:28:52] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Shutdown completed.
+[2026-06-15 07:29:11] [INFO] [com.example.library.LibraryApplication] - Starting LibraryApplication using Java 21.0.10 with PID 29100 (C:\Users\GIA HUY\Desktop\base-project-ss13\target\classes started by GIA HUY in C:\Users\GIA HUY\Desktop\base-project-ss13)
+[2026-06-15 07:29:11] [DEBUG] [com.example.library.LibraryApplication] - Running with Spring Boot v3.2.5, Spring v6.1.6
+[2026-06-15 07:29:11] [INFO] [com.example.library.LibraryApplication] - No active profile set, falling back to 1 default profile: "default"
+[2026-06-15 07:29:11] [INFO] [org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor] - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+[2026-06-15 07:29:11] [INFO] [org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor] - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+[2026-06-15 07:29:12] [INFO] [org.springframework.data.repository.config.RepositoryConfigurationDelegate] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-06-15 07:29:12] [INFO] [org.springframework.data.repository.config.RepositoryConfigurationDelegate] - Finished Spring Data repository scanning in 29 ms. Found 1 JPA repository interface.
+[2026-06-15 07:29:12] [INFO] [org.springframework.boot.web.embedded.tomcat.TomcatWebServer] - Tomcat initialized with port 8080 (http)
+[2026-06-15 07:29:12] [INFO] [org.apache.coyote.http11.Http11NioProtocol] - Initializing ProtocolHandler ["http-nio-8080"]
+[2026-06-15 07:29:12] [INFO] [org.apache.catalina.core.StandardService] - Starting service [Tomcat]
+[2026-06-15 07:29:12] [INFO] [org.apache.catalina.core.StandardEngine] - Starting Servlet engine: [Apache Tomcat/10.1.20]
+[2026-06-15 07:29:12] [INFO] [org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/]] - Initializing Spring embedded WebApplicationContext
+[2026-06-15 07:29:12] [INFO] [org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext] - Root WebApplicationContext: initialization completed in 798 ms
+[2026-06-15 07:29:12] [INFO] [org.hibernate.jpa.internal.util.LogHelper] - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-06-15 07:29:12] [INFO] [org.hibernate.Version] - HHH000412: Hibernate ORM core version 6.4.4.Final
+[2026-06-15 07:29:12] [INFO] [org.hibernate.cache.internal.RegionFactoryInitiator] - HHH000026: Second-level cache disabled
+[2026-06-15 07:29:12] [INFO] [org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-06-15 07:29:12] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Starting...
+[2026-06-15 07:29:12] [INFO] [com.zaxxer.hikari.pool.HikariPool] - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@233235f8
+[2026-06-15 07:29:12] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Start completed.
+[2026-06-15 07:29:13] [INFO] [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-06-15 07:29:13] [INFO] [org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-15 07:29:13] [WARN] [org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-06-15 07:29:13] [INFO] [org.springframework.boot.devtools.autoconfigure.OptionalLiveReloadServer] - LiveReload server is running on port 35729
+[2026-06-15 07:29:13] [INFO] [org.apache.coyote.http11.Http11NioProtocol] - Starting ProtocolHandler ["http-nio-8080"]
+[2026-06-15 07:29:13] [INFO] [org.springframework.boot.web.embedded.tomcat.TomcatWebServer] - Tomcat started on port 8080 (http) with context path ''
+[2026-06-15 07:29:13] [INFO] [com.example.library.LibraryApplication] - Started LibraryApplication in 2.542 seconds (process running for 3.06)
+[2026-06-15 07:30:14] [INFO] [org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-15 07:30:14] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Shutdown initiated...
+[2026-06-15 07:30:14] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Shutdown completed.
